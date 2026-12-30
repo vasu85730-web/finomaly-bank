@@ -6,6 +6,8 @@ A working online bank with **Finomaly** running in the background. Every login a
 
 ![Finomaly Bank home screen](docs/home.png)
 
+📊 **Presentation:** [view the deck (PDF)](docs/Finomaly-Bank-deck.pdf) · [download PowerPoint](docs/Finomaly-Bank-deck.pptx)
+
 ## The problem
 
 Passwords and OTPs prove what someone *knows*, not who they *are*. Phished, leaked or shared credentials let a fraudster log in exactly like the customer, and once they're in, nothing checks whether the same person is still at the keyboard when money moves.
@@ -86,4 +88,4 @@ HTML, CSS and JavaScript · Web Crypto API · Node.js serverless functions · Po
 
 ---
 
-Team **I m the man**
+Designed and built solo: the algorithm, the banking app, the encryption, the backend and the tests.
