@@ -1,0 +1,17 @@
+{
+  "name": "finomaly-bank",
+  "version": "1.0.0",
+  "description": "Finomaly Bank demo: keystroke checks on login and payments",
+  "scripts": {
+    "page": "node dev/build.js",
+    "dev": "node dev/server.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.16",
+    "postgres": "^3.4.5"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
