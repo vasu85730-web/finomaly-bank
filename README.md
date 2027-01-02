@@ -6,6 +6,10 @@ A working online bank with **Finomaly** running in the background. Every login a
 
 ![Finomaly Bank home screen](docs/home.png)
 
+🎬 **Video (3 min):** [watch the explainer](docs/Finomaly-Bank-video.mp4) · [captions](docs/Finomaly-Bank-video.srt)
+
+[![Finomaly Bank explainer video](docs/video-cover.jpg)](docs/Finomaly-Bank-video.mp4)
+
 📊 **Presentation:** [view the deck (PDF)](docs/Finomaly-Bank-deck.pdf) · [download PowerPoint](docs/Finomaly-Bank-deck.pptx)
 
 ## The problem

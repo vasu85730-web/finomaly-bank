@@ -1,0 +1,255 @@
+1
+00:00:01,000 --> 00:00:03,923
+I've run retail banking for fifteen years.
+
+2
+00:00:03,823 --> 00:00:07,888
+And every single week, our fraud desk hears the same story.
+
+3
+00:00:08,388 --> 00:00:12,498
+A customer gets a call from someone pretending to be the bank.
+
+4
+00:00:12,398 --> 00:00:15,796
+They share a one-time password, and within minutes,
+
+5
+00:00:15,696 --> 00:00:17,284
+their savings are gone.
+
+6
+00:00:17,784 --> 00:00:20,601
+Passwords leak in data breaches.
+
+7
+00:00:20,501 --> 00:00:22,468
+SIM swaps hijack OTPs.
+
+8
+00:00:22,368 --> 00:00:26,034
+Phishing links look more real every month.
+
+9
+00:00:25,934 --> 00:00:30,704
+And the stolen money moves through mule accounts before
+
+10
+00:00:30,604 --> 00:00:31,977
+anyone notices.
+
+11
+00:00:32,477 --> 00:00:33,807
+The hardest part?
+
+12
+00:00:33,707 --> 00:00:37,785
+Every one of those logins looked completely legitimate.
+
+13
+00:00:37,685 --> 00:00:38,870
+Right password.
+
+14
+00:00:38,770 --> 00:00:39,594
+Right OTP.
+
+15
+00:00:39,494 --> 00:00:43,934
+Our systems said yes, because they only check what you know.
+
+16
+00:00:43,834 --> 00:00:45,091
+Not who you are.
+
+17
+00:00:47,591 --> 00:00:49,239
+Then, we found Finomaly.
+
+18
+00:00:50,839 --> 00:00:52,746
+Finomaly isn't a new bank,
+
+19
+00:00:52,646 --> 00:00:56,569
+and it isn't another app our customers have to install.
+
+20
+00:00:56,469 --> 00:00:59,071
+It's a behavioural biometrics layer.
+
+21
+00:00:58,971 --> 00:01:03,172
+An algorithm that plugs straight into the login and payment
+
+22
+00:01:03,072 --> 00:01:07,273
+workflows we already run, and quietly answers one question.
+
+23
+00:01:07,173 --> 00:01:09,219
+Is this really our customer?
+
+24
+00:01:11,719 --> 00:01:12,931
+Here's how it works.
+
+25
+00:01:12,831 --> 00:01:14,433
+Everyone types differently.
+
+26
+00:01:15,233 --> 00:01:18,506
+Finomaly measures how long each key is held down,
+
+27
+00:01:18,406 --> 00:01:21,808
+the gap between one key and the next, typing speed,
+
+28
+00:01:21,708 --> 00:01:23,880
+and how steady both rhythms are.
+
+29
+00:01:23,780 --> 00:01:27,182
+Five signals that form a personal typing signature.
+
+30
+00:01:27,682 --> 00:01:30,764
+It never records what you type, only the timing.
+
+31
+00:01:30,664 --> 00:01:32,814
+And every signature is encrypted,
+
+32
+00:01:32,714 --> 00:01:36,542
+with a key that only the customer's own password can unlock.
+
+33
+00:01:37,042 --> 00:01:39,146
+At every login and every payment,
+
+34
+00:01:39,046 --> 00:01:42,790
+one short sentence is compared with the customer's baseline.
+
+35
+00:01:42,690 --> 00:01:46,312
+Eighty-five percent or more, and they're straight through.
+
+36
+00:01:46,212 --> 00:01:49,409
+Between sixty-five and eighty-four, they're let in,
+
+37
+00:01:49,309 --> 00:01:52,567
+but the customer is emailed and the bank is alerted.
+
+38
+00:01:52,467 --> 00:01:55,057
+Below sixty-five, the session is blocked.
+
+39
+00:01:57,557 --> 00:01:58,271
+Meet Asha.
+
+40
+00:01:58,171 --> 00:02:02,081
+From her sofa, she signs in with Google and opens her account.
+
+41
+00:02:02,581 --> 00:02:04,478
+She picks a banking password,
+
+42
+00:02:04,378 --> 00:02:06,584
+then types three short paragraphs,
+
+43
+00:02:06,484 --> 00:02:08,442
+just the way she always types.
+
+44
+00:02:08,342 --> 00:02:11,416
+Finomaly turns them into her encrypted baseline.
+
+45
+00:02:11,916 --> 00:02:15,240
+The next morning, she logs in, types one sentence,
+
+46
+00:02:15,140 --> 00:02:17,561
+and gets a ninety-six percent match.
+
+47
+00:02:17,461 --> 00:02:18,141
+Verified.
+
+48
+00:02:18,041 --> 00:02:20,269
+She never even notices the check.
+
+49
+00:02:22,769 --> 00:02:24,181
+Now, meet a fraudster.
+
+50
+00:02:24,081 --> 00:02:27,105
+He bought Asha's password from a leaked database.
+
+51
+00:02:27,005 --> 00:02:28,417
+He knows it perfectly.
+
+52
+00:02:29,317 --> 00:02:30,732
+He types the password.
+
+53
+00:02:30,632 --> 00:02:31,807
+Then the sentence.
+
+54
+00:02:31,707 --> 00:02:33,361
+But his rhythm isn't hers.
+
+55
+00:02:33,261 --> 00:02:34,556
+Forty-eight percent.
+
+56
+00:02:35,956 --> 00:02:39,591
+The session is blocked and the account goes on hold.
+
+57
+00:02:39,491 --> 00:02:42,989
+Asha gets an email with the session ID and device.
+
+58
+00:02:42,889 --> 00:02:46,456
+And the bank's admin portal flags it, in real time.
+
+59
+00:02:48,956 --> 00:02:49,954
+Same password.
+
+60
+00:02:49,854 --> 00:02:51,045
+Different person.
+
+61
+00:02:50,945 --> 00:02:52,970
+Finomaly knows the difference.
+
+62
+00:02:54,170 --> 00:02:54,922
+Finomaly.
+
+63
+00:02:54,822 --> 00:02:57,820
+Behavioural security that works quietly,
+
+64
+00:02:57,720 --> 00:03:00,429
+inside the banking you already have.
